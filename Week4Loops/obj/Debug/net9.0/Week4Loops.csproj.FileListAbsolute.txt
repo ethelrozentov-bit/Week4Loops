@@ -1,0 +1,14 @@
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/bin/Debug/net9.0/Week4Loops
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/bin/Debug/net9.0/Week4Loops.deps.json
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/bin/Debug/net9.0/Week4Loops.runtimeconfig.json
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/bin/Debug/net9.0/Week4Loops.dll
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/bin/Debug/net9.0/Week4Loops.pdb
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.AssemblyInfoInputs.cache
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.AssemblyInfo.cs
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.csproj.CoreCompileInputs.cache
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.dll
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/refint/Week4Loops.dll
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.pdb
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/Week4Loops.genruntimeconfig.cache
+/Users/ethelkoit/RiderProjects/Week4Loops/Week4Loops/obj/Debug/net9.0/ref/Week4Loops.dll
